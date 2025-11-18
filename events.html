@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - CyberDeals</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="logo.png" alt="CyberDeals" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="super-button">Home</a></li>
+                    <li><a href="#events" class="super-button">Events</a></li>
+                    <li><a href="#deals" class="super-button">Deals</a></li>
+                    <li><a href="#contact" class="super-button">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="events" class="events">
+        <div class="container">
+            <h3>Upcoming Events</h3>
+            <div class="event-controls">
+                <input type="text" id="search-bar" placeholder="Search events..." class="search-input">
+                <select id="sort-bar" class="sort-select">
+                    <option value="date">Sort by Date Released</option>
+                    <option value="popular">Sort by Popularity</option>
+                    <option value="name">Sort by Name</option>
+                </select>
+                <a href="addevent.html" class="create-event-btn">Create Event</a>
+            </div>
+            <div id="event-list" class="event-list">
+                <!-- Events will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact"> 
+        <div class="container">
+            <p>&copy; 2025 CyberDeals. All rights reserved.</p>
+            <p>Contact: info@cyberdeals.com</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
